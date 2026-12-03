@@ -15,11 +15,11 @@ I am a final-year Computer Science student in the double-degree program of the V
 
 ### Publications
 
-- **Privileged On-Policy Distillation for Calibrated Alzheimer's Diagnosis With Missing Modalities**
-  **V. M. K. Nguyen**, et al., U. Bagci. Under review at *IEEE Transactions on Medical Imaging*.
+- **Privileged On-Policy Distillation for Calibrated Alzheimer's Diagnosis With Missing Modalities**<br>
+  **V. M. K. Nguyen**, et al., U. Bagci. Under review at *IEEE Transactions on Medical Imaging*.<br>
   [arXiv](https://arxiv.org/abs/2611.34721)
 
-- **Beyond Visible Boundaries: Benchmarking Foundation Models for Overlapping Cell Segmentation in Microscopic Imaging**
+- **Beyond Visible Boundaries: Benchmarking Foundation Models for Overlapping Cell Segmentation in Microscopic Imaging**<br>
   **V. M. K. Nguyen**, et al. *CVPR 2026 Precognition Workshop*.
 
 ### Projects
