@@ -19,7 +19,8 @@ I am a final-year Computer Science student in the double-degree program of the V
 
 ### 🔭 Currently working on
 
-- Alzheimer's diagnosis when any combination of modalities is missing, now exploring sparse mixture-of-experts models
+- Deciding which diagnostic test is worth ordering next for Alzheimer's diagnosis
+- Generalizing to different missingness patterns across hospitals
 - Human–AI collaboration for clinical imaging at SYNCAI
 
 ### 📰 News
